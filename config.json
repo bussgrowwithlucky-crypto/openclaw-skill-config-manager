@@ -1,0 +1,9 @@
+{
+  "name": "config-manager",
+  "version": "1.0.0",
+  "description": "Manage environment configs across projects",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
